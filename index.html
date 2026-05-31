@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lobos Marinos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+<body>
+     <nav class="navbar navbar-expand-lg navbar-dark navbar-seal">
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="#"> Lobos Marinos</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarLobosTop">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarLobosTop">
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Reserva</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Hábitat</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Explorar
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Especies</a></li>
+                        <li><a class="dropdown-item" href="#">Conservación</a></li>
+                        <li><a class="dropdown-item" href="#">Tours</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Buscar lobos marinos">
+                <button class="btn btn-outline-light" type="submit">Buscar</button>
+            </form>
+
+        </div>
+    </div>
+</nav>
+    <h1 align="center">Lobos Marinos</h1>
+
+    <div class="container">
+        <div class="card" style="width: 18rem;">
+            <img src="https://efeverde.com/wp-content/uploads/2022/04/TG-3LP_0128Mod.jpg" alt="Isla de los Lobos">
+            <div class="card-body">
+                <h5 class="card-title">Isla de los Lobos</h5>
+                <p class="card-text">La mayor colonia de lobos marinos del mundo, hogar de miles de ejemplares.</p>
+                <a href="#" class="btn btn-primary">Saber más</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="  https://s3.amazonaws.com/turismorocha/atractivos/81/med/reserva-de-lobos-marinos-026674000-1479403880.JPG" class="card-img-top" alt="Hábitat marino de lobos marinos">
+            <div class="card-body">
+                <h5 class="card-title">Hábitat Marino</h5>
+                <p class="card-text">Viven en costas rocosas y playas frías del Atlántico Sur y el Pacífico.</p>
+                <a href="#" class="btn btn-primary">Ver hábitat</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="https://www.lavanguardia.com/files/image_990_484/uploads/2020/10/28/5fb2867c2eae2.jpeg" class="card-img-top" alt="Crías de lobos marinos">
+            <div class="card-body">
+                <h5 class="card-title">Crianza</h5>
+                <p class="card-text">Las hembras cuidan a sus crías en colonias durante los meses de verano.</p>
+                <a href="#" class="btn btn-primary">Más sobre crías</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="https://cdn0.expertoanimal.com/es/posts/9/0/8/que_comen_los_lobos_marinos_26809_1200.webp" class="card-img-top" alt="Lobo marino cazando">
+            <div class="card-body">
+                <h5 class="card-title">Alimentación</h5>
+                <p class="card-text">Se alimentan principalmente de peces, calamares y otros animales marinos.</p>
+                <a href="#" class="btn btn-primary">Ver su dieta</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="https://findelmundo.tur.ar/imagecache/large/otaria-flavescens-luciana-mestre-1.jpg" class="card-img-top" alt="Conservación de lobos marinos">
+            <div class="card-body">
+                <h5 class="card-title">Conservación</h5>
+                <p class="card-text">Existen proyectos para proteger sus colonias y reducir la pesca furtiva.</p>
+                <a href="#" class="btn btn-primary">Apoyar la protección</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="carrusel">
+        <div id="carouselExampleDark" class="carousel carousel-dark slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="10">
+                    <img src="https://efeverde.com/wp-content/uploads/2022/04/TG-3LP_0128Mod.jpg" class="d-block w-100" alt="Isla de los Lobos">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Isla de los Lobos</h5>
+                        <p>La mayor colonia de lobos marinos del mundo, famosa por sus playas y vida silvestre.</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="100">
+                    <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/07/dd/bd/isla-de-lobos.jpg?w=1000&h=-1&s=1" class="d-block w-100" alt="Lobos marinos en la costa">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Lobos marinos en la costa</h5>
+                        <p>Estos mamíferos marinos descansan en la arena y buscan alimento en aguas frías.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://www.viajeauruguay.com/wp-content/uploads/2025/06/isla-de-lobos1.jpg" class="d-block w-100" alt="Crianza y colonia de lobos marinos">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Crianza y colonia</h5>
+                        <p>La temporada de cría reúne a hembras y cachorros en grupos protegidos.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </div>
+
+    <form class="formulario">
+        <div class="mb-3">
+            <label for="exampleInputEmail1" class="form-label">Email</label>
+            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+            <div id="emailHelp" class="form-text">No vamos a compartir tu email con nadie.</div>
+        </div>
+        <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Contraseña</label>
+            <input type="password" class="form-control" id="exampleInputPassword1">
+        </div>
+        <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+            <label class="form-check-label" for="exampleCheck1">Acepto los términos y condiciones</label>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar</button>
+    </form>
+
+    <!-- Navbar duplicado eliminado; solo se mantiene el navbar principal temático arriba -->
+
+</body>
+</html>
